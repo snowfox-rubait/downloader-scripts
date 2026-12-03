@@ -72,11 +72,11 @@ def _video_from_lesson(lesson):
 class _KarigoriPathsalaBaseIE(InfoExtractor):
     def _api_headers(self):
         headers = {"Accept": "application/json"}
-        jar = self._get_cookies("https://www.karigoripathsala.com/")
-        for cookie in jar:
-            if cookie.name == TOKEN_COOKIE and "karigoripathsala.com" in cookie.domain:
-                headers["Authorization"] = f"Bearer {unquote(cookie.value)}"
-                break
+        cookies = self._get_cookies("https://www.karigoripathsala.com/")
+        morsel = cookies.get(TOKEN_COOKIE) if hasattr(cookies, "get") else None
+        token = getattr(morsel, "value", morsel)
+        if token:
+            headers["Authorization"] = f"Bearer {unquote(token)}"
         return headers
 
     def _api_get(self, path, video_id):

@@ -18,6 +18,11 @@ site's delivery API.
   browser and pass them with `--cookies`. Browser exports percent-encode
   the token's `|` separator as `%7C`; the extractor URL-decodes it.
 
+## Manual
+
+See [`MANUAL.md`](MANUAL.md) for installation, cookie export, lesson
+and course commands, and troubleshooting.
+
 ## Usage (plugin)
 
 ```bash
@@ -40,5 +45,5 @@ unauthenticated error handling, authenticated lesson resolution
 (154 of 157 enrolled videos resolved; 3 items are broken on the site
 itself and are skipped per-item), and final authenticated plugin
 verification (lesson extraction delegates to YouTube, course playlist
-lists 148 video entries, integration checks pass 8/8). Upstream
-submission is ready pending maintainer review preparation.
+lists 148 video entries, integration checks pass 8/8), and an actual
+yt-dlp media download test. This is distributed as a yt-dlp plugin.

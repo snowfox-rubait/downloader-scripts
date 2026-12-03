@@ -1,0 +1,5 @@
+cookies.txt
+enrolled_courses*.json
+.venv/
+__pycache__/
+*.pyc

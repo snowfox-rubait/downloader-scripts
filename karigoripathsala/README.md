@@ -36,7 +36,9 @@ PYTHONPATH=karigoripathsala yt-dlp --cookies cookies.txt --flat-playlist \
 ## Status
 
 Verified against the live site on 2026-12-03: course playlist extraction,
-unauthenticated error handling, and authenticated lesson resolution
+unauthenticated error handling, authenticated lesson resolution
 (154 of 157 enrolled videos resolved; 3 items are broken on the site
-itself and are skipped per-item). Upstream submission is planned after
-final authenticated plugin verification.
+itself and are skipped per-item), and final authenticated plugin
+verification (lesson extraction delegates to YouTube, course playlist
+lists 148 video entries, integration checks pass 8/8). Upstream
+submission is ready pending maintainer review preparation.

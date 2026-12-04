@@ -1,0 +1,14 @@
+test_catalog_matches_resolver_and_redacts_vidinfra (phase9.test_phase9.Phase9ATests.test_catalog_matches_resolver_and_redacts_vidinfra) ... ok
+test_classifier_and_slug_fail_closed (phase9.test_phase9.Phase9ATests.test_classifier_and_slug_fail_closed) ... ok
+test_manifest_is_deterministic_plan_not_credential (phase9.test_phase9.Phase9ATests.test_manifest_is_deterministic_plan_not_credential) ... ok
+test_missing_mismatched_duplicate_and_missing_metadata_fail_closed (phase9.test_phase9.Phase9ATests.test_missing_mismatched_duplicate_and_missing_metadata_fail_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+.................ss...
+----------------------------------------------------------------------
+Ran 22 tests in 0.008s
+
+OK (skipped=2)

@@ -1,0 +1,115 @@
+{
+  "courses": [
+    {
+      "enrollment_id": 1,
+      "mapping_method": "test",
+      "mapping_status": "verified",
+      "public_course_id": 2,
+      "source_html_sha256": "cdb7a11feef34d4e32b5c0e04b5b6936ec9b6dcc9a6bf46c9a6b4e6381577af4",
+      "title": "Course / A",
+      "tutorials": [
+        {
+          "blocked_reason": null,
+          "eligibility": "eligible_supported",
+          "indicator": "video",
+          "is_demo": false,
+          "link_fields": [
+            "video_link"
+          ],
+          "locator_sha256": null,
+          "order_index": 0,
+          "path": [
+            {
+              "id": 2,
+              "title": "Course / A"
+            },
+            {
+              "id": 2,
+              "title": "Course / A"
+            },
+            {
+              "id": 3,
+              "title": "Section ../One"
+            },
+            {
+              "id": 4,
+              "title": "Module"
+            }
+          ],
+          "provider_kind": "youtube",
+          "provider_url": "https://www.youtube.com/watch?v=x",
+          "title": "Intro ../evil",
+          "tutorial_id": 10
+        },
+        {
+          "blocked_reason": "unresolved_kms_auth",
+          "eligibility": "blocked_unresolved_kms_auth",
+          "indicator": "video",
+          "is_demo": false,
+          "link_fields": [
+            "video_link"
+          ],
+          "locator_sha256": "ae04407ab61cee4decba1ace5eebb1e7a4e3c6b1951f52d7e3b57dfd761b83ef",
+          "order_index": 1,
+          "path": [
+            {
+              "id": 2,
+              "title": "Course / A"
+            },
+            {
+              "id": 2,
+              "title": "Course / A"
+            },
+            {
+              "id": 3,
+              "title": "Section ../One"
+            },
+            {
+              "id": 4,
+              "title": "Module"
+            }
+          ],
+          "provider_kind": "vidinfra",
+          "provider_url": null,
+          "title": "Blocked",
+          "tutorial_id": 11
+        },
+        {
+          "blocked_reason": null,
+          "eligibility": "catalog_only_non_video",
+          "indicator": "pdf",
+          "is_demo": false,
+          "link_fields": [
+            "pdf_link"
+          ],
+          "locator_sha256": null,
+          "order_index": 2,
+          "path": [
+            {
+              "id": 2,
+              "title": "Course / A"
+            },
+            {
+              "id": 2,
+              "title": "Course / A"
+            },
+            {
+              "id": 3,
+              "title": "Section ../One"
+            },
+            {
+              "id": 4,
+              "title": "Module"
+            }
+          ],
+          "provider_kind": "none",
+          "provider_url": null,
+          "title": "Slides",
+          "tutorial_id": 12
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-12-04T04:08:53.673728+00:00",
+  "schema_version": 1
+}

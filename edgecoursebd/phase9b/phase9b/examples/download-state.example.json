@@ -1,0 +1,9 @@
+{
+  "a5ff0425e7db72166f96ed6e54d26dd911a1dc02640f1379fad282cf0875a09c": {
+    "attempt": 1,
+    "bytes": 5,
+    "idempotency_key": "a5ff0425e7db72166f96ed6e54d26dd911a1dc02640f1379fad282cf0875a09c",
+    "output": "downloads/1-course-a/0000-10-intro-evil.mp4",
+    "status": "completed"
+  }
+}

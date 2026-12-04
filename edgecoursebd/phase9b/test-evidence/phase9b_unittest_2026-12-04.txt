@@ -1,0 +1,30 @@
+test_auth_failure_prevents_subprocess (phase9b.test_phase9b.Phase9BTests.test_auth_failure_prevents_subprocess) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmp0l_aaeer'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_output_containment_and_env_isolation (phase9b.test_phase9b.Phase9BTests.test_output_containment_and_env_isolation) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmps29aseel'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_provider_redirect_and_malicious_url_validation (phase9b.test_phase9b.Phase9BTests.test_provider_redirect_and_malicious_url_validation) ... ok
+test_success_skip_and_state (phase9b.test_phase9b.Phase9BTests.test_success_skip_and_state) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpi2okmnxb'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_transient_retry_and_timeout_resumable (phase9b.test_phase9b.Phase9BTests.test_transient_retry_and_timeout_resumable) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpi4mzjjxy'>
+  _warnings.warn(warn_message, ResourceWarning)
+/usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmp3e901wur'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.011s
+
+OK
+.................ss...
+----------------------------------------------------------------------
+Ran 22 tests in 0.011s
+
+OK (skipped=2)
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

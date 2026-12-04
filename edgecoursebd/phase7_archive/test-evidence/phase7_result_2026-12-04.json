@@ -1,0 +1,1 @@
+{"expected_kms_format":"HTTP 200 with raw 16-byte AES-128 key body","failure":"http_error","http_status":403,"key_length_ok":false,"kms_uri_validated":true,"lesson_id":40659,"phase":7,"player_config_ok":true,"proof_verified":true,"request_count":1,"response_validation_ok":false}

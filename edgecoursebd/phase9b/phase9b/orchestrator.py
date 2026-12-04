@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
 import signal
 import subprocess
 import time
@@ -45,6 +46,14 @@ def validate_redirect(provider: str, url: str) -> None:
     validate_provider_url(provider, url)
 
 
+def validate_single_item_url(provider: str, url: str) -> None:
+    validate_provider_url(provider, url)
+    parts = urllib.parse.urlsplit(url)
+    query = urllib.parse.parse_qs(parts.query)
+    if "list" in query or "playlist" in parts.path.lower():
+        raise Rejected("playlist URL rejected")
+
+
 class SubprocessRunner:
     def __call__(self, argv: list[str], env: dict[str, str], timeout: float) -> RunResult:
         proc = subprocess.Popen(argv, shell=False, env=env, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True)
@@ -73,10 +82,12 @@ class YtDlpAdapter:
             raise Rejected("yt-dlp version mismatch")
         self._version_ok = True
 
-    def download(self, url: str, output_template: Path, timeout: float = 3600) -> RunResult:
+    def download(self, provider: str, url: str, output_template: Path, timeout: float = 3600) -> RunResult:
+        validate_single_item_url(provider, url)
         if not self._version_ok:
             self.verify_version()
-        argv = ["yt-dlp", "--ignore-config", "--no-playlist", "--continue", "--no-overwrites", "-o", str(output_template), url]
+        extractor = "youtube" if provider == "youtube" else "vimeo"
+        argv = ["yt-dlp", "--ignore-config", "--no-playlist", "--use-extractors", extractor, "--continue", "--no-overwrites", "-o", str(output_template), url]
         return self.runner(argv, controlled_env(), timeout)
 
 
@@ -131,7 +142,7 @@ class Orchestrator:
             raise Rejected("mapping not verified")
         if tutorial["eligibility"] != "eligible_supported" or tutorial["provider_kind"] not in ALLOWLIST:
             raise Rejected("provider not eligible")
-        validate_provider_url(tutorial["provider_kind"], entry["url"])
+        validate_single_item_url(tutorial["provider_kind"], entry["url"])
         if not tutorial["is_demo"]:
             record = TutorialRecord(course["public_course_id"], tutorial["tutorial_id"], tutorial["order_index"], tuple(p["id"] for p in tutorial["path"]), tutorial["indicator"], tutorial["is_demo"], tutorial["provider_kind"], entry["url"], tuple(tutorial["link_fields"]))
             proof = self.issuer.issue(course["enrollment_id"], record)
@@ -166,15 +177,19 @@ class Orchestrator:
             self.store.event(result); return result
         for attempt in range(1, self.max_attempts + 1):
             try:
-                self._authorize(entry)
+                _, tutorial = self._authorize(entry)
             except (Rejected, ProofError):
                 result = {"idempotency_key": key, "status": "rejected_proof", "attempt": attempt, "error_class": "authorization"}
                 self.store.state[key] = result; self.store.save(); self.store.event(result); return result
             out_template.parent.mkdir(parents=True, exist_ok=True)
-            run = self.adapter.download(entry["url"], out_template)
+            run = self.adapter.download(tutorial["provider_kind"], entry["url"], out_template)
             final = self._final_file(out_template)
             if run.returncode == 0 and final:
-                result = {"idempotency_key": key, "status": "completed", "attempt": attempt, "output": str(final.relative_to(self.root)), "bytes": final.stat().st_size}
+                ffprobe_status = "unavailable"
+                if shutil.which("ffprobe"):
+                    probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", str(final)], shell=False, capture_output=True, text=True, timeout=30)
+                    ffprobe_status = "ok" if probe.returncode == 0 else "failed"
+                result = {"idempotency_key": key, "status": "completed", "attempt": attempt, "output": str(final.relative_to(self.root)), "bytes": final.stat().st_size, "ffprobe_status": ffprobe_status}
                 self.store.state[key] = result; self.store.save(); self.store.event(result); return result
             transient = run.timed_out or run.returncode == 75 or any(m in run.stderr.lower() for m in TRANSIENT_MARKERS)
             status = "cancelled_resumable" if run.timed_out else ("failed_transient" if transient else "failed_permanent")

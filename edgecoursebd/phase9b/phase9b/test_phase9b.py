@@ -82,6 +82,30 @@ class Phase9BTests(unittest.TestCase):
         with self.assertRaises(Rejected): validate_redirect("vimeo", "https://evil.example/video")
         with self.assertRaises(Rejected): validate_provider_url("youtube", "file:///etc/passwd")
 
+    def test_playlist_version_proof_expiry_redaction_atomicity_and_hostile_argv(self):
+        tmp, orch, entry, runner = setup()
+        playlist = dict(entry, url="https://www.youtube.com/watch?v=x&list=abc")
+        self.assertEqual(orch.run_entry(playlist)["status"], "rejected_proof")
+        self.assertEqual(runner.calls, [])
+        bad_version = YtDlpAdapter(runner=lambda argv, env, timeout: RunResult(0, "2025.01.01\n"), version_runner=lambda argv, env, timeout: RunResult(0, "2025.01.01\n"))
+        with self.assertRaises(Rejected): bad_version.verify_version()
+        from edgecourse_offline.enrollment import ProofError
+        from edgecourse_offline.resolver import TutorialRecord
+        issuer = EnrollmentProofIssuer(Provider(True), ttl_seconds=1)
+        verifier = EnrollmentProofVerifier(issuer, "session-1")
+        record = TutorialRecord(2, 10, 0, (2,), "video", False, "youtube", entry["url"], ())
+        proof = issuer.issue(1, record, now=100)
+        with self.assertRaises(ProofError): verifier.verify(proof, record, now=1000)
+        orch.run_entry(entry)
+        history = (Path(tmp.name) / "download-history.jsonl").read_text().lower()
+        for forbidden in ("session-1", "cookie", "token", "signature", "nonce"):
+            self.assertNotIn(forbidden, history)
+        self.assertFalse((Path(tmp.name) / "download-state.tmp").exists())
+        argv = runner.calls[-1][0]
+        self.assertIn("--no-playlist", argv)
+        self.assertIn("--ignore-config", argv)
+        self.assertIsInstance(argv, list)
+
     def test_output_containment_and_env_isolation(self):
         tmp, orch, entry, runner = setup()
         bad = dict(entry, output="../escape.%(ext)s")

@@ -1,0 +1,33 @@
+test_auth_failure_prevents_subprocess (phase9b.test_phase9b.Phase9BTests.test_auth_failure_prevents_subprocess) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpb65_y_n0'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_output_containment_and_env_isolation (phase9b.test_phase9b.Phase9BTests.test_output_containment_and_env_isolation) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpnfyortak'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_playlist_version_proof_expiry_redaction_atomicity_and_hostile_argv (phase9b.test_phase9b.Phase9BTests.test_playlist_version_proof_expiry_redaction_atomicity_and_hostile_argv) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpvnb4ptzd'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_provider_redirect_and_malicious_url_validation (phase9b.test_phase9b.Phase9BTests.test_provider_redirect_and_malicious_url_validation) ... ok
+test_success_skip_and_state (phase9b.test_phase9b.Phase9BTests.test_success_skip_and_state) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpy1srphly'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_transient_retry_and_timeout_resumable (phase9b.test_phase9b.Phase9BTests.test_transient_retry_and_timeout_resumable) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpcsg9tpqg'>
+  _warnings.warn(warn_message, ResourceWarning)
+/usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmppn47oyzh'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.520s
+
+OK
+.................ss...
+----------------------------------------------------------------------
+Ran 22 tests in 0.013s
+
+OK (skipped=2)
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

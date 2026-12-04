@@ -1,0 +1,1421 @@
+{
+  "152": {
+    "course_public_id": 152,
+    "selected": [
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 0,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1569,
+          8102
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 54369,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 1,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1569,
+          8103
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 54370,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 2,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6107
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40659,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 3,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6107
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40660,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 4,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6107
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40661,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 5,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6107
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40662,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 6,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6107
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40663,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 7,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6107
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40664,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 8,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6107
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40665,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 9,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6107
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40666,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 10,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6107
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 149494,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 11,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6108
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40668,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 12,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6108
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 149493,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 13,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6108
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40667,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 14,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6108
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40669,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 15,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6108
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40671,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 16,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6108
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40672,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 17,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6108
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40673,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 18,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6108
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 40674,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 19,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6108
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 227660,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 20,
+        "path_ids": [
+          152,
+          152,
+          495,
+          1090,
+          6108
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 227661,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "redirect",
+        "is_demo": false,
+        "link_fields": [
+          "redirect_link"
+        ],
+        "order_index": 21,
+        "path_ids": [
+          152,
+          152,
+          1640,
+          5229,
+          23080
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 165729,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "redirect",
+        "is_demo": false,
+        "link_fields": [
+          "redirect_link"
+        ],
+        "order_index": 22,
+        "path_ids": [
+          152,
+          152,
+          1640,
+          5229,
+          23080
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 176358,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "redirect",
+        "is_demo": false,
+        "link_fields": [
+          "redirect_link"
+        ],
+        "order_index": 23,
+        "path_ids": [
+          152,
+          152,
+          1640,
+          7157,
+          29654
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 227779,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "redirect",
+        "is_demo": false,
+        "link_fields": [
+          "redirect_link"
+        ],
+        "order_index": 24,
+        "path_ids": [
+          152,
+          152,
+          1640,
+          7157,
+          29654
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 227781,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "pdf",
+        "is_demo": false,
+        "link_fields": [
+          "pdf_link"
+        ],
+        "order_index": 25,
+        "path_ids": [
+          152,
+          152,
+          1640,
+          7158,
+          29655
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 227786,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "redirect",
+        "is_demo": false,
+        "link_fields": [
+          "redirect_link"
+        ],
+        "order_index": 26,
+        "path_ids": [
+          152,
+          152,
+          1748,
+          5587,
+          24280
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 177651,
+        "video_link_shape": null
+      }
+    ],
+    "total_tutorials": 27
+  },
+  "362": {
+    "course_public_id": 362,
+    "selected": [
+      {
+        "indicator": "redirect",
+        "is_demo": false,
+        "link_fields": [
+          "redirect_link"
+        ],
+        "order_index": 0,
+        "path_ids": [
+          362,
+          362,
+          1241,
+          3736
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 121838,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "redirect",
+        "is_demo": false,
+        "link_fields": [
+          "redirect_link"
+        ],
+        "order_index": 1,
+        "path_ids": [
+          362,
+          362,
+          1241,
+          3736
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 121839,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "redirect",
+        "is_demo": false,
+        "link_fields": [
+          "redirect_link"
+        ],
+        "order_index": 2,
+        "path_ids": [
+          362,
+          362,
+          1241,
+          4643
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 172838,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "redirect",
+        "is_demo": false,
+        "link_fields": [
+          "redirect_link"
+        ],
+        "order_index": 3,
+        "path_ids": [
+          362,
+          362,
+          1241,
+          4825
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 154109,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "pdf",
+        "is_demo": false,
+        "link_fields": [
+          "pdf_link"
+        ],
+        "order_index": 4,
+        "path_ids": [
+          362,
+          362,
+          1241,
+          4825
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 154110,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "redirect",
+        "is_demo": false,
+        "link_fields": [
+          "redirect_link"
+        ],
+        "order_index": 5,
+        "path_ids": [
+          362,
+          362,
+          1241,
+          6671
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 213871,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 6,
+        "path_ids": [
+          362,
+          362,
+          1216,
+          3428,
+          15675
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 105603,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 7,
+        "path_ids": [
+          362,
+          362,
+          1216,
+          3428,
+          15675
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 105604,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 8,
+        "path_ids": [
+          362,
+          362,
+          1216,
+          3428,
+          15675
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 135020,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 9,
+        "path_ids": [
+          362,
+          362,
+          1216,
+          3428,
+          15676
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 105605,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 10,
+        "path_ids": [
+          362,
+          362,
+          1216,
+          3428,
+          15676
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 105606,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 11,
+        "path_ids": [
+          362,
+          362,
+          1216,
+          3428,
+          15676
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 105607,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 1622,
+        "path_ids": [
+          362,
+          362,
+          1216,
+          3525,
+          16135
+        ],
+        "provider_kind": "youtube",
+        "tutorial_id": 108850,
+        "video_link_shape": "https://www.youtube.com/watch?v={id}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 1472,
+        "path_ids": [
+          362,
+          362,
+          1216,
+          6404,
+          27382
+        ],
+        "provider_kind": "vimeo",
+        "tutorial_id": 207319,
+        "video_link_shape": "https://vimeo.com/{id}"
+      },
+      {
+        "indicator": "exam",
+        "is_demo": false,
+        "link_fields": [
+          "exam_link"
+        ],
+        "order_index": 913,
+        "path_ids": [
+          362,
+          362,
+          1216,
+          6410,
+          27415
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 207836,
+        "video_link_shape": null
+      }
+    ],
+    "total_tutorials": 2275
+  },
+  "536": {
+    "course_public_id": 536,
+    "selected": [
+      {
+        "indicator": "redirect",
+        "is_demo": false,
+        "link_fields": [
+          "redirect_link"
+        ],
+        "order_index": 0,
+        "path_ids": [
+          536,
+          536,
+          1682,
+          5417
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 173321,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 1,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5418,
+          23757
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 173322,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 2,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5418,
+          23757
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 173323,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 3,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5418,
+          23758
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 173324,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 4,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5418,
+          23758
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 173325,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 5,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5418,
+          23759
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 173326,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 6,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5418,
+          23759
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 173327,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 7,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5418,
+          23760
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 173328,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 8,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5418,
+          23761
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 173329,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 9,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5418,
+          23761
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 173330,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 10,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5418,
+          23762
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 173331,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 11,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5419,
+          23763
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 173332,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 201,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5419,
+          23776
+        ],
+        "provider_kind": "youtube",
+        "tutorial_id": 173522,
+        "video_link_shape": "https://www.youtube.com/watch?v={id}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 196,
+        "path_ids": [
+          536,
+          536,
+          1683,
+          5419,
+          23776
+        ],
+        "provider_kind": "vimeo",
+        "tutorial_id": 173517,
+        "video_link_shape": "https://vimeo.com/{id}"
+      },
+      {
+        "indicator": "exam",
+        "is_demo": false,
+        "link_fields": [
+          "exam_link"
+        ],
+        "order_index": 341,
+        "path_ids": [
+          536,
+          536,
+          1684,
+          5425,
+          23790
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 173658,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "pdf",
+        "is_demo": false,
+        "link_fields": [
+          "pdf_link"
+        ],
+        "order_index": 470,
+        "path_ids": [
+          536,
+          536,
+          1685,
+          5431
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 173787,
+        "video_link_shape": null
+      }
+    ],
+    "total_tutorials": 473
+  },
+  "570": {
+    "course_public_id": 570,
+    "selected": [
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 0,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6333,
+          27146
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 204825,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 1,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6333,
+          27146
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 204826,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 2,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6333,
+          27147
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 204827,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 3,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6333,
+          27147
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 204828,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 4,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6333,
+          27148
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 204829,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 5,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6333,
+          27148
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 204830,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 6,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6333,
+          27149
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 204831,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 7,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6333,
+          27149
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 204832,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 8,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6333,
+          27161
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 204941,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 9,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6333,
+          27161
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 204944,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 10,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6333,
+          27164
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 204947,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": true,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 11,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6333,
+          27164
+        ],
+        "provider_kind": "vidinfra",
+        "tutorial_id": 204951,
+        "video_link_shape": "https://player.vidinfra.com/{uuid}/default/{uuid}"
+      },
+      {
+        "indicator": "video",
+        "is_demo": false,
+        "link_fields": [
+          "video_id",
+          "video_link"
+        ],
+        "order_index": 811,
+        "path_ids": [
+          570,
+          570,
+          1940,
+          6172,
+          26293
+        ],
+        "provider_kind": "vimeo",
+        "tutorial_id": 196173,
+        "video_link_shape": "https://vimeo.com/{id}"
+      },
+      {
+        "indicator": "exam",
+        "is_demo": false,
+        "link_fields": [
+          "exam_link"
+        ],
+        "order_index": 1039,
+        "path_ids": [
+          570,
+          570,
+          1941,
+          6238,
+          26480
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 198844,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "pdf",
+        "is_demo": false,
+        "link_fields": [
+          "pdf_link"
+        ],
+        "order_index": 20,
+        "path_ids": [
+          570,
+          570,
+          1934,
+          6144
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 193278,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "redirect",
+        "is_demo": true,
+        "link_fields": [
+          "redirect_link"
+        ],
+        "order_index": 14,
+        "path_ids": [
+          570,
+          570,
+          1939,
+          6385,
+          27298
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 206420,
+        "video_link_shape": null
+      },
+      {
+        "indicator": "image",
+        "is_demo": false,
+        "link_fields": [
+          "thumb_link"
+        ],
+        "order_index": 16,
+        "path_ids": [
+          570,
+          570,
+          1934,
+          6373
+        ],
+        "provider_kind": "none",
+        "tutorial_id": 206414,
+        "video_link_shape": null
+      }
+    ],
+    "total_tutorials": 2342
+  }
+}

@@ -1,0 +1,1 @@
+"""Offline EdgeCourseBD implementation package."""

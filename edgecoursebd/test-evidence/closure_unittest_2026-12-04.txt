@@ -1,0 +1,28 @@
+$ python3 -m unittest discover -s tests -v
+test_duplicate_handling_detects_duplicate_ids (test_phase1_real_fixtures.Phase1RealFixtureTests.test_duplicate_handling_detects_duplicate_ids) ... ok
+test_real_fixtures_mixed_providers_types_order_no_duplicates (test_phase1_real_fixtures.Phase1RealFixtureTests.test_real_fixtures_mixed_providers_types_order_no_duplicates) ... ok
+test_order_provider_and_path (test_phase1_resolver.Phase1ResolverTests.test_order_provider_and_path) ... ok
+test_no_protected_route_without_valid_session_bound_proof (test_phase2_audit.Phase2AuditTests.test_no_protected_route_without_valid_session_bound_proof) ... ok
+test_production_entry_points_are_gated (test_phase2_audit.Phase2AuditTests.test_production_entry_points_are_gated) ... ok
+test_forged_expired_mismatch_and_mac_key_access (test_phase2_enrollment.Phase2EnrollmentTests.test_forged_expired_mismatch_and_mac_key_access) ... ok
+test_issuer_obtains_evidence_from_trusted_provider_only (test_phase2_enrollment.Phase2EnrollmentTests.test_issuer_obtains_evidence_from_trusted_provider_only) ... ok
+test_non_demo_requires_proof_demo_and_delegation (test_phase3_routing.Phase3RoutingTests.test_non_demo_requires_proof_demo_and_delegation) ... ok
+test_player_and_playlists (test_phase4_parsing.Phase4ParsingTests.test_player_and_playlists) ... ok
+test_player_key_must_come_from_cfg (test_phase4_parsing.Phase4ParsingTests.test_player_key_must_come_from_cfg) ... ok
+test_cache_miss_fails_closed_without_parent_or_network (test_phase5_key_guard.Phase5KeyGuardTests.test_cache_miss_fails_closed_without_parent_or_network) ... ok
+test_every_aes_fragment_gets_cache_key_before_parent (test_phase5_key_guard.Phase5KeyGuardTests.test_every_aes_fragment_gets_cache_key_before_parent) ... ok
+test_invalid_cached_key_fails_closed (test_phase5_key_guard.Phase5KeyGuardTests.test_invalid_cached_key_fails_closed) ... ok
+test_no_stock_or_unsigned_fallback (test_phase5_key_guard.Phase5KeyGuardTests.test_no_stock_or_unsigned_fallback) ... ok
+test_none_fragment_delegates_without_cache_lookup (test_phase5_key_guard.Phase5KeyGuardTests.test_none_fragment_delegates_without_cache_lookup) ... ok
+test_cross_job_isolation_stale_invalidation_single_flight (test_phase5_mock_hls.Phase5MockHlsTests.test_cross_job_isolation_stale_invalidation_single_flight) ... ok
+test_invalidate_during_inflight_fetch_discards_stale_key (test_phase5_mock_hls.Phase5MockHlsTests.test_invalidate_during_inflight_fetch_discards_stale_key) ... ok
+test_cache_miss_never_triggers_parent_key_fetch (test_phase5_ytdlp_compat.Phase5YtdlpCompatTests.test_cache_miss_never_triggers_parent_key_fetch) ... skipped 'yt-dlp not installed in this environment'
+test_pinned_hlsfd_receives_key_without_info_dict_secret (test_phase5_ytdlp_compat.Phase5YtdlpCompatTests.test_pinned_hlsfd_receives_key_without_info_dict_secret) ... skipped 'yt-dlp not installed in this environment'
+test_debug_logging_traceback_cancellation_retry_redaction (test_phase6_security.Phase6SecurityTests.test_debug_logging_traceback_cancellation_retry_redaction) ... ok
+test_logger_exception_traceback_is_redacted (test_phase6_security.Phase6SecurityTests.test_logger_exception_traceback_is_redacted) ... ok
+test_secret_serialization_nested_repr_and_job_state (test_phase6_security.Phase6SecurityTests.test_secret_serialization_nested_repr_and_job_state) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.009s
+
+OK (skipped=2)

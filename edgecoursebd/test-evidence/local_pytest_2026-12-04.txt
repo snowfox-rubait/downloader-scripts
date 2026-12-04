@@ -1,0 +1,30 @@
+$ /tmp/edgecourse-pytest-venv/bin/python -m pytest tests -v -rs
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /tmp/edgecourse-pytest-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/hatch/workspace/edgecoursebd-research/offline_impl
+collecting ... collected 18 items
+
+tests/test_phase1_real_fixtures.py::Phase1RealFixtureTests::test_duplicate_handling_detects_duplicate_ids PASSED [  5%]
+tests/test_phase1_real_fixtures.py::Phase1RealFixtureTests::test_real_fixtures_mixed_providers_types_order_no_duplicates PASSED [ 11%]
+tests/test_phase1_resolver.py::Phase1ResolverTests::test_order_provider_and_path PASSED [ 16%]
+tests/test_phase2_audit.py::Phase2AuditTests::test_no_protected_route_without_valid_session_bound_proof PASSED [ 22%]
+tests/test_phase2_audit.py::Phase2AuditTests::test_production_entry_points_are_gated PASSED [ 27%]
+tests/test_phase2_enrollment.py::Phase2EnrollmentTests::test_forged_expired_mismatch_and_mac_key_access PASSED [ 33%]
+tests/test_phase2_enrollment.py::Phase2EnrollmentTests::test_issuer_obtains_evidence_from_trusted_provider_only PASSED [ 38%]
+tests/test_phase3_routing.py::Phase3RoutingTests::test_non_demo_requires_proof_demo_and_delegation PASSED [ 44%]
+tests/test_phase4_parsing.py::Phase4ParsingTests::test_player_and_playlists PASSED [ 50%]
+tests/test_phase5_key_guard.py::Phase5KeyGuardTests::test_cache_miss_fails_closed_without_parent_or_network PASSED [ 55%]
+tests/test_phase5_key_guard.py::Phase5KeyGuardTests::test_every_aes_fragment_gets_cache_key_before_parent PASSED [ 61%]
+tests/test_phase5_key_guard.py::Phase5KeyGuardTests::test_invalid_cached_key_fails_closed PASSED [ 66%]
+tests/test_phase5_key_guard.py::Phase5KeyGuardTests::test_no_stock_or_unsigned_fallback PASSED [ 72%]
+tests/test_phase5_mock_hls.py::Phase5MockHlsTests::test_cross_job_isolation_stale_invalidation_single_flight PASSED [ 77%]
+tests/test_phase5_ytdlp_compat.py::Phase5YtdlpCompatTests::test_cache_miss_never_triggers_parent_key_fetch SKIPPED [ 83%]
+tests/test_phase5_ytdlp_compat.py::Phase5YtdlpCompatTests::test_pinned_hlsfd_receives_key_without_info_dict_secret SKIPPED [ 88%]
+tests/test_phase6_security.py::Phase6SecurityTests::test_debug_logging_traceback_cancellation_retry_redaction PASSED [ 94%]
+tests/test_phase6_security.py::Phase6SecurityTests::test_secret_serialization_nested_repr_and_job_state PASSED [100%]
+
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_phase5_ytdlp_compat.py:41: yt-dlp not installed in this environment
+SKIPPED [1] tests/test_phase5_ytdlp_compat.py:17: yt-dlp not installed in this environment
+======================== 16 passed, 2 skipped in 0.13s =========================

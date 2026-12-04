@@ -1,0 +1,15 @@
+$ pct exec 261 -- bash -lc "cd /root/offline_impl && /root/edgecourse-research/venv/bin/python -m pytest tests/test_phase5_ytdlp_compat.py tests/test_phase5_key_guard.py -v -rs"
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /root/edgecourse-research/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /root/offline_impl
+collecting ... collected 6 items
+
+tests/test_phase5_ytdlp_compat.py::Phase5YtdlpCompatTests::test_cache_miss_never_triggers_parent_key_fetch PASSED [ 16%]
+tests/test_phase5_ytdlp_compat.py::Phase5YtdlpCompatTests::test_pinned_hlsfd_receives_key_without_info_dict_secret PASSED [ 33%]
+tests/test_phase5_key_guard.py::Phase5KeyGuardTests::test_cache_miss_fails_closed_without_parent_or_network PASSED [ 50%]
+tests/test_phase5_key_guard.py::Phase5KeyGuardTests::test_every_aes_fragment_gets_cache_key_before_parent PASSED [ 66%]
+tests/test_phase5_key_guard.py::Phase5KeyGuardTests::test_invalid_cached_key_fails_closed PASSED [ 83%]
+tests/test_phase5_key_guard.py::Phase5KeyGuardTests::test_no_stock_or_unsigned_fallback PASSED [100%]
+
+============================== 6 passed in 0.28s ===============================

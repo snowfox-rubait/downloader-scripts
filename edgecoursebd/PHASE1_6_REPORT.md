@@ -1,7 +1,7 @@
 # EdgeCourseBD Phases 1-6 Completion Report
 
 Date: 2026-12-04
-Status: Phases 1-6 implemented pending review. Phase 7 is not started and is not authorized by this report.
+Status: Phases 1-6 closed on 2026-12-04 after final source-code review. Implementation commit: `bdad49871e34b676b4b816d1b00eb7b7cef930ef` in `snowfox-rubait/downloader-scripts`. Phase 7 is not started and is not authorized by this report.
 
 ## Test evidence
 

@@ -87,7 +87,7 @@ Acceptance criteria:
 - Phase 5: mocked HLS tests passed locally. Separate pinned yt-dlp compatibility test passed in LXC 261 with yt-dlp `2026.11.23`, verifying HlsFD key receipt without info-dict secrets. This does not verify real VidInfra KMS compatibility.
 - Phase 6: leakage tests passed for debug logging, tracebacks, nested repr, job-state serialization, temporary filenames, cancellation, and retry errors.
 - Phase gate: Phase 6 completion does not authorize Phase 7.
-- Closure status: Phases 1-6 are ready for closure subject to final source-code review. Complete local pytest and LXC 261 compatibility/key-guard outputs are archived under `test-evidence/`. No further architectural changes unless source review identifies a concrete defect. Phase 7 remains unstarted and unauthorized; Phase 8 remains separately gated.
+- Closure status: Phases 1-6 are closed on 2026-12-04 after final source-code review. Implementation archived in `snowfox-rubait/downloader-scripts` commit `bdad49871e34b676b4b816d1b00eb7b7cef930ef`. Complete local pytest, LXC 261 compatibility/key-guard, review, pinned, and closure outputs are archived under `test-evidence/`. Phase 7 remains unstarted and unauthorized; Phase 8 remains separately gated.
 
 ## Phase 7: Authorized KMS integration test
 

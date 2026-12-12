@@ -1,0 +1,36 @@
+test_auth_failure_prevents_subprocess (phase9b.test_phase9b.Phase9BTests.test_auth_failure_prevents_subprocess) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmp0e8whbnh'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_output_containment_and_env_isolation (phase9b.test_phase9b.Phase9BTests.test_output_containment_and_env_isolation) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpf95i_hxz'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_playlist_version_proof_expiry_redaction_atomicity_and_hostile_argv (phase9b.test_phase9b.Phase9BTests.test_playlist_version_proof_expiry_redaction_atomicity_and_hostile_argv) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmp3gtwvw9p'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_provider_redirect_and_malicious_url_validation (phase9b.test_phase9b.Phase9BTests.test_provider_redirect_and_malicious_url_validation) ... ok
+test_success_skip_and_state (phase9b.test_phase9b.Phase9BTests.test_success_skip_and_state) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmprj54sv9x'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_telemetry_hostile_output_schema_and_retry_independence (phase9b.test_phase9b.Phase9BTests.test_telemetry_hostile_output_schema_and_retry_independence) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpt0qa6zth'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_transient_retry_and_timeout_resumable (phase9b.test_phase9b.Phase9BTests.test_transient_retry_and_timeout_resumable) ... /usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmp7344bsoc'>
+  _warnings.warn(warn_message, ResourceWarning)
+/usr/lib/python3.12/tempfile.py:1075: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/tmp/tmpltphx51f'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.273s
+
+OK
+.................ss...
+----------------------------------------------------------------------
+Ran 22 tests in 0.010s
+
+OK (skipped=2)
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
